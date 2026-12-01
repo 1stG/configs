@@ -11383,14 +11383,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici-types@npm:*":
-  version: 8.14.0
-  resolution: "undici-types@npm:8.14.0"
-  checksum: 10c0/b0cc001df337b46e5ad61885031dbf62ec1ed1023db729191b6bb6f91faebaa0eb1d8ffa0694f1a83bbba56343f1c04910007b6de64d57de42894b4c49af1cb9
-  languageName: node
-  linkType: hard
-
-"undici-types@npm:~8.9.0":
+"undici-types@npm:*, undici-types@npm:~8.9.0":
   version: 8.9.0
   resolution: "undici-types@npm:8.9.0"
   checksum: 10c0/51c712c20c087368f62c6fc0f2bc49fa76bfe5dec28ff01584bb677ff29b0622569783c02d43e151143808c48c0503f804093bd2c491b10f2a830138034cb451
