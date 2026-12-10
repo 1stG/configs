@@ -25,7 +25,7 @@
   ],
   "peerDependencies": {
     "postcss-html": "^2.0.0",
-    "postcss-less": "^7.0.0",
+    "postcss-less": "^8.0.0",
     "postcss-markdown": "^2.0.0",
     "postcss-scss": "^4.0.9",
     "prettier": ">=3.6.0",
