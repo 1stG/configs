@@ -34,7 +34,7 @@
   },
   "dependencies": {
     "autoprefixer": "^10.5.0",
-    "cssnano": "^9.0.0",
+    "cssnano": "^10.0.0",
     "cssnano-preset-advanced": "^10.0.0",
     "postcss-import": "^17.0.0",
     "postcss-modules": "^9.0.0",
