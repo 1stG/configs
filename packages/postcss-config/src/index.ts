@@ -78,19 +78,17 @@ export const defineConfig = ({
   }
 
   if (shouldMinify) {
+    const preset = require(advanced ? 'cssnano/presets/advanced' : 'cssnano/presets/default')
     plugins.push(
       require('cssnano')({
         ...cssnanoOptions,
-        // oxlint-disable-next-line typescript/no-unsafe-type-assertion -- cssnano preset union
-        preset: (cssnanoOptions?.preset ?? [
-          advanced ? 'advanced' : 'default',
-          {
-            discardComments: {
-              removeAll: true,
-            },
-            ...presetOptions,
+        preset: cssnanoOptions?.preset ?? preset,
+        options: {
+          discardComments: {
+            removeAll: true,
           },
-        ]) as never,
+          ...presetOptions,
+        },
       }),
     )
   }
