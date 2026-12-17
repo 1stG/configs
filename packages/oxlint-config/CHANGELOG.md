@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0
+
+### Minor Changes
+
+- [#465](https://github.com/1stG/configs/pull/465) [`6dab468`](https://github.com/1stG/configs/commit/6dab46818d064e491868cec2fcd3c4db9f751171) Thanks [@JounQin](https://github.com/JounQin)! - Allow explicit `== null` / `!= null` comparisons via the `eqeqeq` rule's
+  `null: 'ignore'` option.
+
 ## 1.2.0
 
 ### Minor Changes
