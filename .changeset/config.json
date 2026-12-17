@@ -11,5 +11,6 @@
   "access": "restricted",
   "baseBranch": "master",
   "updateInternalDependencies": "patch",
+  "format": false,
   "ignore": []
 }
