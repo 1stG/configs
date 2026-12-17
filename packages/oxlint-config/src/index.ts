@@ -147,7 +147,7 @@ export const defineConfig = ({
       }),
       'arrow-body-style': 'error',
       curly: ['error', 'all'],
-      eqeqeq: ['error', 'always'],
+      eqeqeq: ['error', 'always', { null: 'ignore' }],
       'no-case-declarations': 'error',
       'no-else-return': ['error', { allowElseIf: false }],
       'no-empty': ['error', { allowEmptyCatch: true }],
