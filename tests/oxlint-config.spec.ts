@@ -59,6 +59,7 @@ describe('@1stg/oxlint-config', () => {
     expect(defineOxlint({ react: false }).plugins).not.toContain('react')
     expect(defineOxlint({ react: true }).plugins).toContain('react')
     expect(defineOxlint({ react: true }).plugins).toContain('react-perf')
+    expect(defineOxlint().rules?.eqeqeq).toEqual(['error', 'always', { null: 'ignore' }])
     expect(defineOxlint().categories).toEqual({
       correctness: 'error',
       perf: 'warn',
