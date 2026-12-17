@@ -1,5 +1,16 @@
 # Change Log
 
+## 7.1.0
+
+### Minor Changes
+
+- [#461](https://github.com/1stG/configs/pull/461) [`a163514`](https://github.com/1stG/configs/commit/a16351401f596e40e65f2c2b7081efbcbbcd2bc8) Thanks [@renovate](https://github.com/apps/renovate)! - chore(deps): bump parser and plugin dependencies
+  
+  - `eslint-plugin-unicorn` to `^81.0.0`
+  - `cssnano` to `^10.0.0`, using its new preset API
+  - `prettier-plugin-properties` to `^0.4.0`
+  - `postcss-less` to `^9.0.0`
+
 ## 7.0.0
 
 ### Major Changes
