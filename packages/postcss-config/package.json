@@ -33,13 +33,13 @@
     }
   },
   "dependencies": {
-    "autoprefixer": "^10.5.0",
-    "cssnano": "^10.0.0",
+    "autoprefixer": "^10.7.1",
+    "cssnano": "^10.2.0",
     "cssnano-preset-advanced": "^10.0.0",
-    "postcss-import": "^17.0.0",
-    "postcss-modules": "^9.0.0",
+    "postcss-import": "^17.0.1",
+    "postcss-modules": "^9.1.4",
     "postcss-normalize": "^13.0.1",
-    "postcss-preset-env": "^10.6.1 || ^11.3.0",
+    "postcss-preset-env": "^10.6.1 || ^11.6.3",
     "postcss-url": "^10.1.4"
   },
   "publishConfig": {

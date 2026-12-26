@@ -24,8 +24,8 @@
     "lib"
   ],
   "dependencies": {
-    "remark-cjk-friendly": "^2.0.1",
-    "remark-cjk-friendly-gfm-strikethrough": "^2.0.1",
+    "remark-cjk-friendly": "^2.3.6",
+    "remark-cjk-friendly-gfm-strikethrough": "^2.3.5",
     "remark-frontmatter": "^5.0.0",
     "remark-gfm": "^4.0.1",
     "remark-lint": "^10.0.1",
