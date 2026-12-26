@@ -32,12 +32,12 @@
     }
   },
   "dependencies": {
-    "@commitlint/config-conventional": "^21.0.2",
-    "@commitlint/config-workspace-scopes": "^21.0.2",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/config-workspace-scopes": "^21.3.0",
     "@pkgr/utils": "^4.1.0"
   },
   "devDependencies": {
-    "@commitlint/types": "^21.2.3"
+    "@commitlint/types": "^21.3.0"
   },
   "publishConfig": {
     "access": "public"

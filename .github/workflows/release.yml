@@ -38,7 +38,6 @@ jobs:
         id: changesets
         uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: 'chore: release package(s)'
           pr-title: 'chore: release package(s)'
           publish-script: yarn release
