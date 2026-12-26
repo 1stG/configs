@@ -63,7 +63,7 @@
     "markuplint": "^5.3.0",
     "nano-staged": "^1.0.2",
     "npm-run-all2": "^9.0.1",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.89.0",
     "oxlint-tsgolint": "^7.0.2005",
     "postcss": "^8.5.15",
@@ -89,7 +89,7 @@
     "vitest": "^5.0.0",
     "vue": "^3.5.35",
     "vue-tsc": "^3.3.3",
-    "yarn-berry-deduplicate": "^8.0.0"
+    "yarn-berry-deduplicate": "^9.0.0"
   },
   "resolutions": {
     "typescript": "npm:@typescript/typescript6@^6.0.2"
