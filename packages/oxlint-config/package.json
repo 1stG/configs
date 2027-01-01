@@ -24,11 +24,15 @@
     "lib"
   ],
   "peerDependencies": {
-    "oxlint": ">=1.89.0",
-    "oxlint-tsgolint": "^7.0.2005"
+    "oxlint": ">=1.92.0",
+    "oxlint-tsgolint": "^7.0.2005",
+    "tsrs": ">=7.1.0"
   },
   "peerDependenciesMeta": {
     "oxlint-tsgolint": {
+      "optional": true
+    },
+    "tsrs": {
       "optional": true
     }
   },

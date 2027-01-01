@@ -37,7 +37,7 @@ export interface OxlintConfigOptions extends OxlintConfig {
   vitest?: boolean
   /** Enable Jest globals and rules. @default false */
   jest?: boolean
-  /** Enable rules that require type information. @default installed `oxlint-tsgolint` */
+  /** Enable rules that require type information. @default installed `tsrs` or `oxlint-tsgolint` */
   typeAware?: boolean
   /** Options merged into `no-magic-numbers`; `false` disables the rule. */
   noMagicNumbers?: false | NoMagicNumbersOptions
@@ -50,7 +50,7 @@ export interface OxlintConfigOptions extends OxlintConfig {
 export const defineConfig = ({
   categories = { correctness: 'error', perf: 'warn' },
   jest = isPkgAvailable('jest'),
-  typeAware = isPkgAvailable('oxlint-tsgolint/package.json'),
+  typeAware = isPkgAvailable('tsrs/package.json') || isPkgAvailable('oxlint-tsgolint/package.json'),
   noMagicNumbers,
   jsdoc = true,
   node = true,
