@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0
+
+### Minor Changes
+
+- [#473](https://github.com/1stG/configs/pull/473) [`4169785`](https://github.com/1stG/configs/commit/416978538a824cf3a893e228b7aef2efb88eb991) Thanks [@JounQin](https://github.com/JounQin)! - Enable type-aware rules by default when `tsrs` is installed, and add `tsrs` as an optional peer dependency.
+
 ## 1.3.0
 
 ### Minor Changes
