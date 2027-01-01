@@ -95,7 +95,7 @@ __metadata:
     markuplint: "npm:^5.11.0"
     nano-staged: "npm:^1.0.2"
     npm-run-all2: "npm:^9.1.0"
-    oxfmt: "npm:^0.84.0"
+    oxfmt: "npm:^0.85.0"
     oxlint: "npm:^1.99.0"
     oxlint-tsgolint: "npm:^7.1.2000"
     postcss: "npm:^8.5.35"
@@ -107,7 +107,7 @@ __metadata:
     prettier: "npm:^3.10.3"
     prettier-plugin-ini: "npm:^1.3.0"
     prettier-plugin-properties: "npm:^0.4.0"
-    prettier-plugin-sh: "npm:^0.20.2"
+    prettier-plugin-sh: "npm:^0.21.0"
     prettier-plugin-stylus: "npm:^0.1.0"
     react: "npm:^19.3.1"
     rxjs: "npm:^7.8.2"
@@ -263,7 +263,7 @@ __metadata:
     prettier-plugin-jsdoc: ^1.8.1
     prettier-plugin-jsdoc-type: ^0.2.0
     prettier-plugin-properties: ^0.4.0
-    prettier-plugin-sh: ^0.20.0
+    prettier-plugin-sh: ^0.21.0
     prettier-plugin-stylus: ^0.1.0
     prettier-plugin-toml: ^4.0.0
   peerDependenciesMeta:
@@ -2180,135 +2180,135 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-android-arm-eabi@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-android-arm-eabi@npm:0.84.0"
+"@oxfmt/binding-android-arm-eabi@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-android-arm-eabi@npm:0.85.0"
   conditions: os=android & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-android-arm64@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-android-arm64@npm:0.84.0"
+"@oxfmt/binding-android-arm64@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-android-arm64@npm:0.85.0"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-darwin-arm64@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-darwin-arm64@npm:0.84.0"
+"@oxfmt/binding-darwin-arm64@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-darwin-arm64@npm:0.85.0"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-darwin-x64@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-darwin-x64@npm:0.84.0"
+"@oxfmt/binding-darwin-x64@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-darwin-x64@npm:0.85.0"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-freebsd-x64@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-freebsd-x64@npm:0.84.0"
+"@oxfmt/binding-freebsd-x64@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-freebsd-x64@npm:0.85.0"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-arm-gnueabihf@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-linux-arm-gnueabihf@npm:0.84.0"
+"@oxfmt/binding-linux-arm-gnueabihf@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-linux-arm-gnueabihf@npm:0.85.0"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-arm-musleabihf@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-linux-arm-musleabihf@npm:0.84.0"
+"@oxfmt/binding-linux-arm-musleabihf@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-linux-arm-musleabihf@npm:0.85.0"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-arm64-gnu@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-linux-arm64-gnu@npm:0.84.0"
+"@oxfmt/binding-linux-arm64-gnu@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-linux-arm64-gnu@npm:0.85.0"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-arm64-musl@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-linux-arm64-musl@npm:0.84.0"
+"@oxfmt/binding-linux-arm64-musl@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-linux-arm64-musl@npm:0.85.0"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-ppc64-gnu@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-linux-ppc64-gnu@npm:0.84.0"
+"@oxfmt/binding-linux-ppc64-gnu@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-linux-ppc64-gnu@npm:0.85.0"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-riscv64-gnu@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-linux-riscv64-gnu@npm:0.84.0"
+"@oxfmt/binding-linux-riscv64-gnu@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-linux-riscv64-gnu@npm:0.85.0"
   conditions: os=linux & cpu=riscv64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-riscv64-musl@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-linux-riscv64-musl@npm:0.84.0"
+"@oxfmt/binding-linux-riscv64-musl@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-linux-riscv64-musl@npm:0.85.0"
   conditions: os=linux & cpu=riscv64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-s390x-gnu@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-linux-s390x-gnu@npm:0.84.0"
+"@oxfmt/binding-linux-s390x-gnu@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-linux-s390x-gnu@npm:0.85.0"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-x64-gnu@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-linux-x64-gnu@npm:0.84.0"
+"@oxfmt/binding-linux-x64-gnu@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-linux-x64-gnu@npm:0.85.0"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-x64-musl@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-linux-x64-musl@npm:0.84.0"
+"@oxfmt/binding-linux-x64-musl@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-linux-x64-musl@npm:0.85.0"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-openharmony-arm64@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-openharmony-arm64@npm:0.84.0"
+"@oxfmt/binding-openharmony-arm64@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-openharmony-arm64@npm:0.85.0"
   conditions: os=openharmony & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-win32-arm64-msvc@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-win32-arm64-msvc@npm:0.84.0"
+"@oxfmt/binding-win32-arm64-msvc@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-win32-arm64-msvc@npm:0.85.0"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-win32-ia32-msvc@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-win32-ia32-msvc@npm:0.84.0"
+"@oxfmt/binding-win32-ia32-msvc@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-win32-ia32-msvc@npm:0.85.0"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-win32-x64-msvc@npm:0.84.0":
-  version: 0.84.0
-  resolution: "@oxfmt/binding-win32-x64-msvc@npm:0.84.0"
+"@oxfmt/binding-win32-x64-msvc@npm:0.85.0":
+  version: 0.85.0
+  resolution: "@oxfmt/binding-win32-x64-msvc@npm:0.85.0"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -7672,29 +7672,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"oxfmt@npm:^0.84.0":
-  version: 0.84.0
-  resolution: "oxfmt@npm:0.84.0"
+"oxfmt@npm:^0.85.0":
+  version: 0.85.0
+  resolution: "oxfmt@npm:0.85.0"
   dependencies:
-    "@oxfmt/binding-android-arm-eabi": "npm:0.84.0"
-    "@oxfmt/binding-android-arm64": "npm:0.84.0"
-    "@oxfmt/binding-darwin-arm64": "npm:0.84.0"
-    "@oxfmt/binding-darwin-x64": "npm:0.84.0"
-    "@oxfmt/binding-freebsd-x64": "npm:0.84.0"
-    "@oxfmt/binding-linux-arm-gnueabihf": "npm:0.84.0"
-    "@oxfmt/binding-linux-arm-musleabihf": "npm:0.84.0"
-    "@oxfmt/binding-linux-arm64-gnu": "npm:0.84.0"
-    "@oxfmt/binding-linux-arm64-musl": "npm:0.84.0"
-    "@oxfmt/binding-linux-ppc64-gnu": "npm:0.84.0"
-    "@oxfmt/binding-linux-riscv64-gnu": "npm:0.84.0"
-    "@oxfmt/binding-linux-riscv64-musl": "npm:0.84.0"
-    "@oxfmt/binding-linux-s390x-gnu": "npm:0.84.0"
-    "@oxfmt/binding-linux-x64-gnu": "npm:0.84.0"
-    "@oxfmt/binding-linux-x64-musl": "npm:0.84.0"
-    "@oxfmt/binding-openharmony-arm64": "npm:0.84.0"
-    "@oxfmt/binding-win32-arm64-msvc": "npm:0.84.0"
-    "@oxfmt/binding-win32-ia32-msvc": "npm:0.84.0"
-    "@oxfmt/binding-win32-x64-msvc": "npm:0.84.0"
+    "@oxfmt/binding-android-arm-eabi": "npm:0.85.0"
+    "@oxfmt/binding-android-arm64": "npm:0.85.0"
+    "@oxfmt/binding-darwin-arm64": "npm:0.85.0"
+    "@oxfmt/binding-darwin-x64": "npm:0.85.0"
+    "@oxfmt/binding-freebsd-x64": "npm:0.85.0"
+    "@oxfmt/binding-linux-arm-gnueabihf": "npm:0.85.0"
+    "@oxfmt/binding-linux-arm-musleabihf": "npm:0.85.0"
+    "@oxfmt/binding-linux-arm64-gnu": "npm:0.85.0"
+    "@oxfmt/binding-linux-arm64-musl": "npm:0.85.0"
+    "@oxfmt/binding-linux-ppc64-gnu": "npm:0.85.0"
+    "@oxfmt/binding-linux-riscv64-gnu": "npm:0.85.0"
+    "@oxfmt/binding-linux-riscv64-musl": "npm:0.85.0"
+    "@oxfmt/binding-linux-s390x-gnu": "npm:0.85.0"
+    "@oxfmt/binding-linux-x64-gnu": "npm:0.85.0"
+    "@oxfmt/binding-linux-x64-musl": "npm:0.85.0"
+    "@oxfmt/binding-openharmony-arm64": "npm:0.85.0"
+    "@oxfmt/binding-win32-arm64-msvc": "npm:0.85.0"
+    "@oxfmt/binding-win32-ia32-msvc": "npm:0.85.0"
+    "@oxfmt/binding-win32-x64-msvc": "npm:0.85.0"
     tinypool: "npm:2.2.0"
   peerDependencies:
     "@astrojs/compiler-rs": ^0.5.0 || ^0.6.0
@@ -7748,7 +7748,7 @@ __metadata:
       optional: true
   bin:
     oxfmt: bin/oxfmt
-  checksum: 10c0/43cd263fab549fc75031f253581b8a87e29b6ab3ff9262761f74619d970c3c2e0a408f5ef1e34d375adbbb65eb140d5006bc930a7dafcc5a4ebd4e1702789342
+  checksum: 10c0/4c1c5ce004866a7ffe1dae06f07ac1a01ca1c079b3def777f01721efd420a7ad53701ed97ba7ed7c3cacdfad14f442c869b89444c0cd4a44171630206029b843
   languageName: node
   linkType: hard
 
@@ -9084,15 +9084,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier-plugin-sh@npm:^0.20.2":
-  version: 0.20.2
-  resolution: "prettier-plugin-sh@npm:0.20.2"
+"prettier-plugin-sh@npm:^0.21.0":
+  version: 0.21.0
+  resolution: "prettier-plugin-sh@npm:0.21.0"
   dependencies:
     "@reteps/dockerfmt": "npm:^0.5.4"
-    sh-syntax: "npm:^0.7.0"
+    sh-syntax: "npm:^0.8.7"
   peerDependencies:
     prettier: ^3.6.0
-  checksum: 10c0/3fabfa370c77de6874dfe83e760f9613bc14912260e5319b0c453b41ffdc0c91948f4a2dac98edf1606760fc744cc58b9f9b31198d7fe59219317e86dcc26d63
+  checksum: 10c0/74844bff291fd90172070026707de0e8e0bb047ba114d7390925764c5b857b37ca203b5e2e613e0317c1fe217469af9ab04d2079fc373ef280631cf71f95da39
   languageName: node
   linkType: hard
 
@@ -10423,10 +10423,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sh-syntax@npm:^0.7.0":
-  version: 0.7.0
-  resolution: "sh-syntax@npm:0.7.0"
-  checksum: 10c0/04eb1589e59d0d0313d1ca09718e0ae675f4ac74eb915377ff1c44dbdc7814d3917c5d981bff4e26fd0b313c358fd8de38e8838a8bd96f4608284de99c412319
+"sh-syntax@npm:^0.8.7":
+  version: 0.8.9
+  resolution: "sh-syntax@npm:0.8.9"
+  checksum: 10c0/c5bc3d10c90990ba79f28ce590b038398415073750d17cf2902851f11016414ae170744bd20f5741782cd2d8838320c17fdd358f2788cae504619e4f007ed8b8
   languageName: node
   linkType: hard
 
