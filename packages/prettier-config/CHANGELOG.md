@@ -1,5 +1,11 @@
 # Change Log
 
+## 7.2.0
+
+### Minor Changes
+
+- [#470](https://github.com/1stG/configs/pull/470) [`c7f0216`](https://github.com/1stG/configs/commit/c7f021646903eb6b73dbb161d1c4488e82b0cf5d) Thanks [@renovate](https://github.com/apps/renovate)! - feat: bump `prettier-plugin-sh` to v0.21.0
+
 ## 7.1.0
 
 ### Minor Changes
