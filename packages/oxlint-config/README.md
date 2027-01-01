@@ -44,7 +44,7 @@ Use `defineConfig` only when you need options.
 | `vue`            | installed `vue`                          | Vue rules.                                                         |
 | `vitest`         | installed `vitest`                       | Vitest globals and rules.                                          |
 | `jest`           | installed `jest`                         | Jest globals and rules.                                            |
-| `typeAware`      | installed `oxlint-tsgolint`              | Enable rules requiring type info.                                  |
+| `typeAware`      | installed `tsrs` or `oxlint-tsgolint`    | Enable rules requiring type info.                                  |
 | `noMagicNumbers` | `undefined`                              | Options merged into `no-magic-numbers`; `false` disables it.       |
 
 `ignorePatterns` is the native Oxlint field and can be passed directly; there
@@ -107,11 +107,11 @@ import, jsdoc, react, vue, node, promise, Vitest, Jest) cover the rest.
 
 - Oxlint parses JavaScript, TypeScript, JSX and Vue. Markdown, JSON, YAML and
   TOML are formatted by `@1stg/oxfmt-config` instead of linted.
-- Type-aware rules require the `oxlint-tsgolint` package. `oxlint --type-aware`
+- Type-aware rules require the `tsrs` or `oxlint-tsgolint` package. `oxlint --type-aware`
   enables Oxlint's own type-aware defaults, but the extra rules added by this
   preset (for example `typescript/no-misused-promises`) are guarded by
-  `typeAware` and need `typeAware: true` (or an installed `oxlint-tsgolint`, which
-  is the default).
+  `typeAware` and need `typeAware: true` (or an installed `tsrs` /
+  `oxlint-tsgolint`, which is the default).
 
 ## Sponsors and Backers
 
