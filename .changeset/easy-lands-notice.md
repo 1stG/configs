@@ -2,4 +2,4 @@
 "@1stg/prettier-config": minior
 ---
 
-feat: bump `sh-syntax` to v0.21.0
+feat: bump `prettier-plugin-sh` to v0.21.0
